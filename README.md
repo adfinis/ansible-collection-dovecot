@@ -4,6 +4,11 @@
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/adfinis/ansible-collection-dovecot/ansible-lint.yml)
 [![adfinis.dovecot on Ansible Galaxy](https://img.shields.io/badge/collection-adfinis.dovecot-blue)](https://galaxy.ansible.com/ui/repo/published/adfinis/dovecot/)
 
+> [!WARNING]
+> This Ansible collection is deprecated and should not be used for new installations.
+> It was created for Dovecot CE 2.3, which is no longer actively maintained.
+
+
 Collection to deploy the [Dovecot](https://dovecot.org/) IMAP server.
 
 ## Requirements
